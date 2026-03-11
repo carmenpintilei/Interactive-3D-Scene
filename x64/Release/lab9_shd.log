@@ -1,0 +1,8 @@
+﻿  main.cpp
+  Previous IPDB and IOBJ mismatch, fall back to full compilation.
+LINK : warning LNK4098: defaultlib 'LIBCMT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  Generating code
+  All 1800 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+libglew32.lib(glew.obj) : warning LNK4099: PDB '' was not found with 'libglew32.lib(glew.obj)' or at ''; linking object as if no debug info
+  lab9_shd.vcxproj -> D:\AN 3\PG\LAB9\lab9_shd\x64\Release\lab9_shd.exe

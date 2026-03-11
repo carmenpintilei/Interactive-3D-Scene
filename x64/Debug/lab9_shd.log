@@ -1,0 +1,4 @@
+﻿  Camera.cpp
+  main.cpp
+  Generating Code...
+LINK : fatal error LNK1168: cannot open D:\AN 3\PG\LAB9\lab9_shd\x64\Debug\lab9_shd.exe for writing
